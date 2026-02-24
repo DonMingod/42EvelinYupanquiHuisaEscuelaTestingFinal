@@ -1,0 +1,22 @@
+[
+  {
+    "id": 602,
+    "username": "evelin602",
+    "firstName": "Evelin",
+    "lastName": "Yupanqui Huisa",
+    "email": "evelin602@test.com",
+    "password": "P@ssw0rd1",
+    "phone": "900000001",
+    "userStatus": 1
+  },
+  {
+    "id": 603,
+    "username": "evelin603",
+    "firstName": "Evelin",
+    "lastName": "Yupanqui Huisa",
+    "email": "evelin603@test.com",
+    "password": "P@ssw0rd1",
+    "phone": "900000002",
+    "userStatus": 1
+  }
+]

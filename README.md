@@ -12,10 +12,22 @@ Suite de pruebas automatizadas para la API de Petstore usando Karate, ejecutada 
 
 Este proyecto contiene pruebas automatizadas para validar la funcionalidad de la API de Petstore, cubriendo:
 
-- User : Pruebas de creación, consulta, actualización, eliminación, login y logout de usuarios.
-- Store: Pruebas de creación, consulta y eliminación de órdenes.
+### User
+- Creación de usuarios con datos válidos e inválidos
+- Consulta de usuarios por nombre de usuario
+- Actualización de datos de usuario
+- Eliminación de usuarios
+- Login y logout de usuarios
+- Validación de campos requeridos y formatos de datos
 
-Cada módulo incluye escenarios happy path (flujos exitosos) y unhappy path (casos de error y validaciones negativas).
+### Store
+- Creación de órdenes con datos válidos e inválidos
+- Consulta de órdenes por ID
+- Eliminación de órdenes
+- Validación de estados de orden
+- Manejo de órdenes inexistentes
+
+Cada módulo incluye escenarios **happy path** (flujos exitosos) y **unhappy path** (casos de error y validaciones negativas).
 
 ## Ejecucion de pruebas
 

@@ -1,0 +1,10 @@
+{
+  "id": "abc",
+  "username": "",
+  "firstName": 123,
+  "lastName": null,
+  "email": "not-an-email",
+  "password": "",
+  "phone": "invalid-phone",
+  "userStatus": "wrong"
+}
